@@ -1,0 +1,2 @@
+# Preface
+Analytic Matrix for ALMA POLArimetry (AMAPOLA) is a set of polarization calibration scripts to characterize polarization performance of ALMA. The scripts are used for [monitoring Stokes parameters of Grid Survey sources](https://www.alma.cl/~skameno/AMAPOLA/). And the script ingests polarization degree and angle to the [ALMA Calibrator Source Catalogue](https://sourcecat.osf.alma.cl/sc/).
